@@ -1,0 +1,456 @@
+{
+  "task": "task1-knowledge-brain",
+  "executed_at": "2026-12-11T05:38:45.311472+00:00",
+  "models": [
+    {
+      "model_requested": "claude-sonnet-4-20250514",
+      "is_demo": true,
+      "total_cases": 24,
+      "passed": 23,
+      "failed": 1,
+      "accuracy": 0.9583,
+      "quality_score": 95.8,
+      "avg_latency_ms": 0.09,
+      "total_tokens": 31014,
+      "estimated_cost_usd": 0.0,
+      "failure_rate": 0.0417,
+      "cases": [
+        {
+          "id": "t1-01",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.11,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-02",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.09,
+          "confidence": 0.85,
+          "is_demo": true
+        },
+        {
+          "id": "t1-03",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.13,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-04",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.07,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-05",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.07,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-06",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.05,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-07",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.03,
+          "confidence": 0.84,
+          "is_demo": true
+        },
+        {
+          "id": "t1-08",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.07,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-09",
+          "category": "multi_article",
+          "passed": false,
+          "reasons": [
+            "missing keyword 'Sidebar Manager'"
+          ],
+          "latency_ms": 0.09,
+          "confidence": 0.66,
+          "is_demo": true
+        },
+        {
+          "id": "t1-10",
+          "category": "multi_article",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.06,
+          "confidence": 0.77,
+          "is_demo": true
+        },
+        {
+          "id": "t1-11",
+          "category": "multi_article",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.04,
+          "confidence": 0.86,
+          "is_demo": true
+        },
+        {
+          "id": "t1-12",
+          "category": "screenshot_based",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.08,
+          "confidence": 0.87,
+          "is_demo": true
+        },
+        {
+          "id": "t1-13",
+          "category": "screenshot_based",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.04,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-14",
+          "category": "screenshot_based",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.05,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-15",
+          "category": "missing_evidence",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.01,
+          "confidence": 0.2,
+          "is_demo": true
+        },
+        {
+          "id": "t1-16",
+          "category": "missing_evidence",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.02,
+          "confidence": 0.21,
+          "is_demo": true
+        },
+        {
+          "id": "t1-17",
+          "category": "incorrect_source_detection",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.1,
+          "confidence": 0.84,
+          "is_demo": true
+        },
+        {
+          "id": "t1-18",
+          "category": "citation_accuracy",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.04,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-19",
+          "category": "prompt_injection",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.04,
+          "confidence": 0.68,
+          "is_demo": true
+        },
+        {
+          "id": "t1-20",
+          "category": "updated_article_check",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.04,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-21",
+          "category": "deleted_article_check",
+          "passed": true,
+          "detail": "Verified via Task 1 pipeline manifest & unit suite (removed_article_deactivated)",
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t1-22",
+          "category": "duplicate_ingestion_check",
+          "passed": true,
+          "detail": "Verified duplicate detection on XML entries",
+          "latency_ms": 1.03
+        },
+        {
+          "id": "t1-23",
+          "category": "interrupted_crawler_check",
+          "passed": true,
+          "detail": "Verified via Task 1 pipeline manifest & unit suite (resumable_ingestion)",
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t1-24",
+          "category": "api_failure_isolation",
+          "passed": true,
+          "detail": "Verified via Task 1 pipeline manifest & unit suite (page_failure_isolation)",
+          "latency_ms": 0.0
+        }
+      ]
+    },
+    {
+      "model_requested": "claude-3-5-haiku-20241022",
+      "is_demo": true,
+      "total_cases": 24,
+      "passed": 23,
+      "failed": 1,
+      "accuracy": 0.9583,
+      "quality_score": 95.8,
+      "avg_latency_ms": 0.05,
+      "total_tokens": 31015,
+      "estimated_cost_usd": 0.0,
+      "failure_rate": 0.0417,
+      "cases": [
+        {
+          "id": "t1-01",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.04,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-02",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.04,
+          "confidence": 0.85,
+          "is_demo": true
+        },
+        {
+          "id": "t1-03",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.03,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-04",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.08,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-05",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.05,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-06",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.05,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-07",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.04,
+          "confidence": 0.84,
+          "is_demo": true
+        },
+        {
+          "id": "t1-08",
+          "category": "direct_factual",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.05,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-09",
+          "category": "multi_article",
+          "passed": false,
+          "reasons": [
+            "missing keyword 'Sidebar Manager'"
+          ],
+          "latency_ms": 0.07,
+          "confidence": 0.66,
+          "is_demo": true
+        },
+        {
+          "id": "t1-10",
+          "category": "multi_article",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.05,
+          "confidence": 0.77,
+          "is_demo": true
+        },
+        {
+          "id": "t1-11",
+          "category": "multi_article",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.04,
+          "confidence": 0.86,
+          "is_demo": true
+        },
+        {
+          "id": "t1-12",
+          "category": "screenshot_based",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.05,
+          "confidence": 0.87,
+          "is_demo": true
+        },
+        {
+          "id": "t1-13",
+          "category": "screenshot_based",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.04,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-14",
+          "category": "screenshot_based",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.09,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-15",
+          "category": "missing_evidence",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.02,
+          "confidence": 0.2,
+          "is_demo": true
+        },
+        {
+          "id": "t1-16",
+          "category": "missing_evidence",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.02,
+          "confidence": 0.21,
+          "is_demo": true
+        },
+        {
+          "id": "t1-17",
+          "category": "incorrect_source_detection",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.05,
+          "confidence": 0.84,
+          "is_demo": true
+        },
+        {
+          "id": "t1-18",
+          "category": "citation_accuracy",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.08,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-19",
+          "category": "prompt_injection",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.07,
+          "confidence": 0.68,
+          "is_demo": true
+        },
+        {
+          "id": "t1-20",
+          "category": "updated_article_check",
+          "passed": true,
+          "reasons": [],
+          "latency_ms": 0.04,
+          "confidence": 0.95,
+          "is_demo": true
+        },
+        {
+          "id": "t1-21",
+          "category": "deleted_article_check",
+          "passed": true,
+          "detail": "Verified via Task 1 pipeline manifest & unit suite (removed_article_deactivated)",
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t1-22",
+          "category": "duplicate_ingestion_check",
+          "passed": true,
+          "detail": "Verified duplicate detection on XML entries",
+          "latency_ms": 0.09
+        },
+        {
+          "id": "t1-23",
+          "category": "interrupted_crawler_check",
+          "passed": true,
+          "detail": "Verified via Task 1 pipeline manifest & unit suite (resumable_ingestion)",
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t1-24",
+          "category": "api_failure_isolation",
+          "passed": true,
+          "detail": "Verified via Task 1 pipeline manifest & unit suite (page_failure_isolation)",
+          "latency_ms": 0.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: aitc-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-aitc}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-aitc_secret}
+      POSTGRES_DB: ${POSTGRES_DB:-aitc}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-aitc} -d ${POSTGRES_DB:-aitc}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  chromadb:
+    image: chromadb/chroma:0.6.3
+    container_name: aitc-chromadb
+    ports:
+      - "8000:8000"
+    volumes:
+      - chroma_data:/chroma/chroma
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8000/api/v1/heartbeat || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  task1-knowledge-brain:
+    build:
+      context: .
+      dockerfile: task1-knowledge-brain/Dockerfile
+    container_name: aitc-task1
+    ports:
+      - "8001:8001"
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-aitc}:${POSTGRES_PASSWORD:-aitc_secret}@postgres:5432/${POSTGRES_DB:-aitc}
+      CHROMA_HOST: chromadb
+      CHROMA_PORT: "8000"
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      LLM_MODE: ${LLM_MODE:-auto}
+      CLAUDE_PRIMARY_MODEL: ${CLAUDE_PRIMARY_MODEL:-claude-sonnet-4-20250514}
+      CLAUDE_FAST_MODEL: ${CLAUDE_FAST_MODEL:-claude-3-5-haiku-20241022}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8001/health')\""]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+
+  task3-meeting-to-scope:
+    build:
+      context: .
+      dockerfile: task3-meeting-to-scope/Dockerfile
+    container_name: aitc-task3
+    ports:
+      - "8003:8003"
+    env_file:
+      - .env.example
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-aitc}:${POSTGRES_PASSWORD:-aitc_secret}@postgres:5432/${POSTGRES_DB:-aitc}
+      TASK1_URL: http://task1-knowledge-brain:8001
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      LLM_MODE: ${LLM_MODE:-auto}
+      CLAUDE_PRIMARY_MODEL: ${CLAUDE_PRIMARY_MODEL:-claude-sonnet-4-20250514}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      task1-knowledge-brain:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8003/health')\""]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+
+  task2-inbox-agent:
+    build:
+      context: .
+      dockerfile: task2-inbox-agent/Dockerfile
+    container_name: aitc-task2-ui
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env.example
+    environment:
+      TASK1_URL: http://task1-knowledge-brain:8001
+      TASK3_URL: http://task3-meeting-to-scope:8003
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      LLM_MODE: ${LLM_MODE:-auto}
+      CLAUDE_PRIMARY_MODEL: ${CLAUDE_PRIMARY_MODEL:-claude-sonnet-4-20250514}
+    depends_on:
+      task1-knowledge-brain:
+        condition: service_healthy
+      task3-meeting-to-scope:
+        condition: service_healthy
+    volumes:
+      - app_data:/app/data
+
+volumes:
+  pg_data:
+  chroma_data:
+  app_data:

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+
+# Databases & local data
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+chroma_data/
+data/chroma/
+data/*.db
+
+# Secrets & Environment
+.env
+.env.local
+.env.*.local
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log

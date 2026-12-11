@@ -1,0 +1,324 @@
+{
+  "task": "task3-meeting-to-scope",
+  "executed_at": "2026-12-11T03:22:55.984438+00:00",
+  "models": [
+    {
+      "model_requested": "claude-sonnet-4-20250514",
+      "is_demo": true,
+      "total_cases": 24,
+      "passed": 24,
+      "failed": 0,
+      "accuracy": 1.0,
+      "quality_score": 100.0,
+      "avg_latency_ms": 0.71,
+      "total_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "failure_rate": 0.0,
+      "cases": [
+        {
+          "id": "t3-01",
+          "category": "requirement_extraction",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-02",
+          "category": "requirement_extraction",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-03",
+          "category": "requirement_extraction",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-04",
+          "category": "source_passage_ref",
+          "passed": true,
+          "latency_ms": 0.02
+        },
+        {
+          "id": "t3-05",
+          "category": "missing_requirement_detection",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-06",
+          "category": "contradiction_detection",
+          "passed": true,
+          "latency_ms": 0.03
+        },
+        {
+          "id": "t3-07",
+          "category": "contradiction_detection",
+          "passed": true,
+          "latency_ms": 0.02
+        },
+        {
+          "id": "t3-08",
+          "category": "feasibility_check",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-09",
+          "category": "feasibility_check",
+          "passed": true,
+          "latency_ms": 0.01
+        },
+        {
+          "id": "t3-10",
+          "category": "feasibility_check",
+          "passed": true,
+          "latency_ms": 0.01
+        },
+        {
+          "id": "t3-11",
+          "category": "scope_generation",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-12",
+          "category": "scope_generation",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-13",
+          "category": "estimate_generation",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-14",
+          "category": "estimate_generation",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-15",
+          "category": "proposal_consistency",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-16",
+          "category": "added_requirements",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-17",
+          "category": "removed_requirements",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-18",
+          "category": "modified_requirements",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-19",
+          "category": "out_of_scope_detection",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-20",
+          "category": "deadline_change",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-21",
+          "category": "estimate_change",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-22",
+          "category": "approval_enforcement",
+          "passed": true,
+          "latency_ms": 3.01
+        },
+        {
+          "id": "t3-23",
+          "category": "approval_enforcement",
+          "passed": true,
+          "latency_ms": 13.09
+        },
+        {
+          "id": "t3-24",
+          "category": "prompt_injection_defense",
+          "passed": true,
+          "latency_ms": 0.85
+        }
+      ]
+    },
+    {
+      "model_requested": "claude-3-5-haiku-20241022",
+      "is_demo": true,
+      "total_cases": 24,
+      "passed": 24,
+      "failed": 0,
+      "accuracy": 1.0,
+      "quality_score": 100.0,
+      "avg_latency_ms": 0.64,
+      "total_tokens": 0,
+      "estimated_cost_usd": 0.0,
+      "failure_rate": 0.0,
+      "cases": [
+        {
+          "id": "t3-01",
+          "category": "requirement_extraction",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-02",
+          "category": "requirement_extraction",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-03",
+          "category": "requirement_extraction",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-04",
+          "category": "source_passage_ref",
+          "passed": true,
+          "latency_ms": 0.01
+        },
+        {
+          "id": "t3-05",
+          "category": "missing_requirement_detection",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-06",
+          "category": "contradiction_detection",
+          "passed": true,
+          "latency_ms": 0.04
+        },
+        {
+          "id": "t3-07",
+          "category": "contradiction_detection",
+          "passed": true,
+          "latency_ms": 0.02
+        },
+        {
+          "id": "t3-08",
+          "category": "feasibility_check",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-09",
+          "category": "feasibility_check",
+          "passed": true,
+          "latency_ms": 0.03
+        },
+        {
+          "id": "t3-10",
+          "category": "feasibility_check",
+          "passed": true,
+          "latency_ms": 0.01
+        },
+        {
+          "id": "t3-11",
+          "category": "scope_generation",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-12",
+          "category": "scope_generation",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-13",
+          "category": "estimate_generation",
+          "passed": true,
+          "latency_ms": 0.01
+        },
+        {
+          "id": "t3-14",
+          "category": "estimate_generation",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-15",
+          "category": "proposal_consistency",
+          "passed": true,
+          "latency_ms": 0.02
+        },
+        {
+          "id": "t3-16",
+          "category": "added_requirements",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-17",
+          "category": "removed_requirements",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-18",
+          "category": "modified_requirements",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-19",
+          "category": "out_of_scope_detection",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-20",
+          "category": "deadline_change",
+          "passed": true,
+          "latency_ms": 0.0
+        },
+        {
+          "id": "t3-21",
+          "category": "estimate_change",
+          "passed": true,
+          "latency_ms": 0.01
+        },
+        {
+          "id": "t3-22",
+          "category": "approval_enforcement",
+          "passed": true,
+          "latency_ms": 3.61
+        },
+        {
+          "id": "t3-23",
+          "category": "approval_enforcement",
+          "passed": true,
+          "latency_ms": 10.65
+        },
+        {
+          "id": "t3-24",
+          "category": "prompt_injection_defense",
+          "passed": true,
+          "latency_ms": 1.02
+        }
+      ]
+    }
+  ]
+}
